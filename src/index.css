@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-amber: #f59e0b;
+  --color-brand-dark: #0a0a0a;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-dark text-[#E0E0E0] antialiased;
+  }
+}
+
+@layer components {
+  .calc-btn-num {
+    @apply flex items-center justify-center rounded-xl transition-all font-medium text-xl h-14 bg-white/5 text-[#E0E0E0] hover:bg-white/10;
+  }
+  
+  .calc-btn-op {
+    @apply flex items-center justify-center rounded-xl transition-all font-medium text-xl h-14 bg-amber-500/10 text-brand-amber hover:bg-amber-500/20;
+  }
+
+  .calc-btn-action {
+    @apply flex items-center justify-center rounded-xl transition-all font-medium text-xl h-14 bg-amber-500 text-brand-dark hover:bg-amber-600;
+  }
+}
